@@ -13,22 +13,6 @@
   --todo-line: #e0c24a;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #15181b;
-    --surface: #1c2024;
-    --text: #e6e8ea;
-    --muted: #9aa3ab;
-    --line: #2d3338;
-    --accent: #8fb8de;
-    --accent-soft: #1f2a35;
-    --tag-bg: #3a2c1a;
-    --tag-text: #f0c48a;
-    --todo-bg: #3b3415;
-    --todo-line: #8a7a2a;
-  }
-}
-
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
 
