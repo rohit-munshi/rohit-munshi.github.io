@@ -1,0 +1,11 @@
+# Private originals: keep these off the public site
+CV.pdf
+cv.pdf
+cv_public.pdf
+Rohit_headshot.PNG
+
+# Paper drafts (some are marked "do not cite"). To post a PDF, copy it into files/.
+papers/
+
+# Local tool settings
+.claude/
